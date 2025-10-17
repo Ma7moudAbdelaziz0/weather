@@ -26,6 +26,7 @@ btnChange.onclick = () => {
         default:
             pMessage.innerText = "Please enter sunny, rainy, or cloudy!";
             inputWeather.value="";
-
+            document.body.style.backgroundImage = null;
     }
+
 }
